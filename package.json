@@ -1,0 +1,28 @@
+{
+  "name": "youtube-pain-analyzer-agent",
+  "version": "1.0.0",
+  "description": "Agente Inteligente para Transformar Comentários do YouTube em Produtos Lucrativos",
+  "type": "module",
+  "main": "youtube-pain-analyzer-agent.js",
+  "scripts": {
+    "start": "node youtube-pain-analyzer-agent.js",
+    "test": "node youtube-pain-analyzer-agent.js comentarios_youtube.txt"
+  },
+  "keywords": [
+    "youtube",
+    "pain-points",
+    "product-ideas",
+    "ai-agent",
+    "claude",
+    "infoproducts",
+    "digital-marketing"
+  ],
+  "author": "Ana Alves - CLAUDIUM Engine",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
